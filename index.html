@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxLibris - Tu Lector PWA con IA</title>
+    <meta name="description" content="Lector de PDF y ePub con voces neuronales y capacidad offline.">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#000000">
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+
+    <!-- Google Fonts: Inter & Newsreader -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Newsreader:opsz,wght@6..72,400;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#121212',
+                        tertiary: '#1e1e1e',
+                        accent: '#1db954',
+                        'text-primary': '#ffffff',
+                        'text-secondary': '#b3b3b3'
+                    },
+                    boxShadow: {
+                        'accent-glow': '0 0 20px rgba(29, 185, 84, 0.3)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-primary text-text-primary overflow-hidden h-screen w-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/index.jsx"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js');
+            });
+        }
+    </script>
+</body>
+
+</html>

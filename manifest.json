@@ -1,0 +1,27 @@
+{
+    "name": "VoxLibris",
+    "short_name": "VoxLibris",
+    "description": "Lectura híbrida visual + auditiva con síntesis de voz",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#0a0a0f",
+    "theme_color": "#6366f1",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%236366f1' width='192' height='192' rx='32'/><path fill='white' d='M48 152V40c0-4.4 3.6-8 8-8h40a48 48 0 0 1 0 96H64v24c0 4.4-3.6 8-8 8s-8-3.6-8-8zM64 112h32a32 32 0 0 0 0-64H64v64z'/></svg>",
+            "sizes": "192x192",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%236366f1' width='512' height='512' rx='64'/><path fill='white' d='M128 400V80c0-8.8 7.2-16 16-16h96c70.7 0 128 57.3 128 128s-57.3 128-128 128h-80v80c0 8.8-7.2 16-16 16s-16-7.2-16-16zm48-112h80c53 0 96-43 96-96s-43-96-96-96h-80v192z'/></svg>",
+            "sizes": "512x512",
+            "type": "image/svg+xml"
+        }
+    ],
+    "categories": ["books", "education", "utilities"],
+    "lang": "es",
+    "dir": "ltr",
+    "scope": "/",
+    "prefer_related_applications": false
+}
